@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un regalo para ti mi niño lindo 💕</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f2; /* Rosa suave */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: auto; /* Permitir scroll si es necesario */
+        }
+        .container {
+            text-align: center;
+            max-width: 1000px; /* Un poco más ancho para más espacio */
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            height: 100%; /* Ocupar toda la altura */
+        }
+        .screen {
+            display: none; /* Ocultar por defecto */
+            flex: 1; /* Expandir para ocupar espacio disponible */
+        }
+        .screen.active {
+            display: flex;
+            flex-direction: column;
+        }
+        h1, h2 {
+            color: #d63384; /* Rosa oscuro */
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        button {
+            background-color: #ff69b4; /* Rosa brillante */
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+            align-self: center;
+        }
+        button:hover {
+            background-color: #ff1493; /* Rosa más intenso */
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Más grande para ocupar espacio */
+            gap: 15px;
+            flex: 1; /* Expandir la galería para ocupar el resto del espacio */
+            overflow: auto; /* Scroll interno si es necesario */
+        }
+        .gallery img {
+            width: 100%;
+            height: 250px; /* Más alto para ocupar más */
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Pantalla 1: Mensajes románticos -->
+        <div id="screen1" class="screen active">
+            <h1>¡Bienvenido, amor! 😍</h1>
+            <p>Esta parte es solamente para ti...</p>
+            <p>Para hacerte saber lo mucho que me encantas... 💖</p>
+            <p>Eres mi sol, mi luna y mis estrellas. Te amo con todo mi corazón. 🌟❤️</p>
+            <button onclick="showGallery()">¡Espero que te guste este detalle..! 📸</button>
+        </div>
+
+        <!-- Pantalla 2: Galería de imágenes -->
+        <div id="screen2" class="screen">
+            <h2>¡Nuestra Galería de Amor! 💑</h2>
+            <p>Recuerdos que atesoro para siempre. Cada imagen es un beso para ti. 😘</p>
+            <div class="gallery">
+                <!-- Tus imágenes locales (sube estas junto al HTML para la web) -->
+                <img src="imagen1.jpeg" alt="Te extraño">
+                <img src="imagen2.jpg" alt="sin darme cuenta, pero fue bonito">
+                <img src="imagen3.jpeg" alt="y es hermoso">
+                <img src="imagen4.jpeg" alt="ya se me antojo jsjs">
+                <img src="imagen5.jpeg" alt="ahora entiendo todo">
+                <img src="imagen6.jpeg" alt="por completo">
+                <img src="imagen7.jpeg" alt="hermoso y bello">
+                <img src="imagen8.jpeg" alt="y demasiado">
+                <img src="imagen9.jpeg" alt="eres mi todo">
+                <img src="imagen10.jpeg" alt="siempre para ti">
+                <img src="imagen11.jpeg" alt="ojito, se puede jsjs">
+                <img src="imagen12.jpeg" alt="eres mucho mas que eso">
+                <img src="imagen13.jpeg" alt="simplemente te amo">
+                <img src="imagen14.jpeg" alt="pero aun asi quiero seguir">
+                <img src="imagen15.jpeg" alt="asta donde se pueda">
+                <img src="imagen16.jpeg" alt="es mas que lindo, demasiado hermoso">
+                <img src="imagen17.jpeg" alt="siempre feliz contigo">
+                <img src="imagen18.jpeg" alt="no necesito mas, solo a ti">
+                <img src="imagen19.jpeg" alt="ocupo jsjs">
+                <img src="imagen20.jpeg" alt="y demasiado">
+                <img src="imagen21.jpeg" alt="sin importar completamente nada">
+                <img src="imagen22.jpeg" alt="y nunca lo olvides">
+                <img src="imagen23.jpeg" alt="necesito mejorar mis sueño">
+                <img src="imagen24.jpeg" alt="todo por ti..">
+                <img src="imagen25.jpeg" alt="seria lo mas feliz jsjs ">
+                <img src="imagen26.jpeg" alt="que dure todo lo que se pueda">
+                <img src="imagen27.jpeg" alt="anelo">
+                <img src="imagen28.jpeg" alt="y por eso me encantas demasiado">
+                <img src="imagen29.jpeg" alt="ufff, lo mejor jsjs">
+                <img src="imagen30.jpeg" alt="te extranño y encerio que quiero verte">
+                <img src="imagen31.jpeg" alt="sin importar nada, solamente tu">
+                <img src="imagen32.jpeg" alt="y esa eres tu">
+                <img src="imagen33.jpeg" alt="y mas que eso, me encantas">
+                <img src="imagen34.jpeg" alt="los cuales no puedo olvidar">
+                <!-- Agrega más <img> tags aquí si necesitas -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showGallery() {
+            document.getElementById('screen1').classList.remove('active');
+            document.getElementById('screen2').classList.add('active');
+        }
+    </script>
+</body>
+</html>
